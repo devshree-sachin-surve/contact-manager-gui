@@ -7,6 +7,13 @@
 
 **Problem.** Managing contacts in plain text or spreadsheets lacks instant search, validation, and visual recognition. **Contact Manager GUI** is a Python phone-book style desktop app with photo attachments, automatic name-initials avatars, auto-capitalized contact names, regex validation, and JSON persistence.
 
+## Demo
+
+<p align="center">
+  <img src="docs/contacts_demo_1.png" alt="Contact Book Light Mode" width="380">
+  <img src="docs/contacts_demo_2.png" alt="Contact Book Dark Mode" width="380">
+</p>
+
 ## Architecture
 
 ```mermaid
